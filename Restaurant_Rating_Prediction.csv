@@ -1,0 +1,1001 @@
+City,Cuisine,Average_Cost,Monthly_Customers,Monthly_Orders,Avg_Delivery_Time,Online_Delivery,Restaurant_Rating
+Coimbatore,South Indian,909,1326,601,17,0,3.5
+Tirunelveli,North Indian,754,1928,165,10,0,2.9
+Tirunelveli,South Indian,724,1014,833,30,1,3.5
+Thanjavur,Cafe,978,226,197,35,0,3.5
+Erode,Cafe,309,1081,1080,34,1,3.5
+Vellore,North Indian,517,1608,1336,18,0,3.8
+Tirunelveli,North Indian,537,522,382,19,1,3.8
+Coimbatore,South Indian,827,1133,692,12,0,3.8
+Vellore,Cafe,614,2803,1594,15,1,3.6
+Trichy,North Indian,773,2800,800,27,0,2.7
+Vellore,Cafe,805,2481,999,31,1,3.4
+Chennai,Biryani,991,331,306,20,1,3.8
+Salem,Bakery,367,2884,2144,22,1,3.5
+Madurai,Biryani,912,2499,2307,18,1,4.2
+Vellore,Bakery,374,766,621,25,0,3.7
+Coimbatore,Chinese,792,855,796,23,0,3.6
+Thanjavur,Fast Food,691,1229,123,31,0,2.8
+Tirunelveli,Cafe,937,2825,1493,13,1,3.6
+Hosur,South Indian,889,1278,1125,34,0,3.4
+Coimbatore,Cafe,804,2279,914,14,1,3.7
+Tirunelveli,South Indian,763,1527,1100,10,0,4.0
+Trichy,Biryani,209,1186,261,12,1,3.6
+Tirunelveli,Chinese,281,2902,2046,40,0,3.0
+Thanjavur,Pizza,366,2408,923,32,1,3.1
+Erode,Fast Food,679,2049,347,17,0,2.8
+Chennai,Biryani,752,1102,107,12,0,2.9
+Chennai,Bakery,222,2305,1074,18,1,3.3
+Madurai,Fast Food,398,2137,1753,23,0,3.3
+Vellore,Bakery,583,1883,1056,37,0,3.1
+Coimbatore,South Indian,562,1589,323,17,0,2.9
+Hosur,Chinese,582,951,385,24,0,3.3
+Coimbatore,Fast Food,977,2454,501,11,0,3.5
+Salem,Chinese,566,2189,2071,16,1,4.3
+Madurai,Pizza,152,1799,643,39,1,2.8
+Tirunelveli,Fast Food,308,977,403,16,0,3.3
+Tirunelveli,South Indian,915,1484,217,11,1,3.3
+Tirunelveli,Chinese,208,2280,428,37,0,2.5
+Coimbatore,Biryani,563,691,683,17,0,3.9
+Vellore,Bakery,417,1036,785,32,1,3.4
+Vellore,Chinese,837,2843,1328,24,1,3.6
+Coimbatore,South Indian,619,2744,2406,13,0,3.8
+Tirunelveli,Cafe,285,1629,240,38,0,2.5
+Madurai,Fast Food,706,1439,1352,35,0,3.5
+Tirunelveli,Cafe,829,624,237,18,0,3.5
+Tirunelveli,Chinese,428,1354,1338,16,1,3.9
+Trichy,Fast Food,407,408,147,30,1,3.4
+Chennai,South Indian,491,735,368,15,1,3.6
+Vellore,South Indian,264,508,453,38,0,3.4
+Erode,Chinese,590,722,142,19,1,3.5
+Chennai,Bakery,365,2993,1122,31,0,2.9
+Tirunelveli,Pizza,785,833,342,37,0,3.2
+Madurai,Pizza,175,934,854,39,1,3.7
+Vellore,Biryani,423,852,818,13,1,4.3
+Hosur,Biryani,354,2085,816,19,0,3.0
+Salem,Pizza,486,1341,242,40,1,2.7
+Tirunelveli,Pizza,845,2396,1456,40,0,2.8
+Trichy,Chinese,744,1287,178,13,1,3.2
+Erode,Pizza,770,2294,573,22,0,2.9
+Vellore,South Indian,682,2405,907,21,1,3.1
+Erode,Bakery,829,710,407,26,1,3.6
+Erode,Pizza,863,1411,1235,14,0,3.7
+Vellore,Chinese,780,2531,1332,22,0,3.2
+Salem,Pizza,954,2575,1419,24,1,3.4
+Salem,Fast Food,962,895,774,12,1,4.0
+Thanjavur,Bakery,245,1162,735,17,0,3.3
+Chennai,Biryani,636,2703,398,24,1,3.3
+Thanjavur,Biryani,885,1772,1112,22,0,3.2
+Chennai,North Indian,947,1941,548,15,1,3.1
+Salem,North Indian,617,746,575,31,1,3.8
+Hosur,Pizza,1000,2444,1926,38,0,3.4
+Hosur,Fast Food,415,1212,667,34,1,3.3
+Trichy,Fast Food,229,1370,580,18,1,3.4
+Tirunelveli,North Indian,291,817,336,22,0,3.3
+Coimbatore,Pizza,567,1555,1211,24,1,3.4
+Vellore,Pizza,938,2592,180,37,1,2.7
+Erode,Cafe,921,1797,958,27,0,3.2
+Trichy,Pizza,647,318,199,20,1,3.8
+Hosur,Chinese,787,2387,210,39,1,2.8
+Chennai,North Indian,808,1955,377,37,1,2.7
+Trichy,Pizza,485,1066,565,20,1,3.7
+Vellore,Cafe,920,1926,616,36,0,2.8
+Tirunelveli,South Indian,508,1118,765,12,0,3.8
+Salem,Biryani,170,2744,724,17,0,3.1
+Coimbatore,Biryani,626,1249,855,15,0,3.8
+Madurai,Cafe,260,2570,205,39,1,2.7
+Vellore,Pizza,882,1012,177,28,0,2.6
+Trichy,North Indian,965,2518,268,21,1,3.2
+Coimbatore,Bakery,162,1920,1784,25,0,3.6
+Erode,Fast Food,874,826,545,15,1,3.8
+Tirunelveli,Fast Food,626,1984,1791,33,1,3.5
+Salem,North Indian,435,2046,599,34,1,3.1
+Vellore,Bakery,179,2224,1431,15,1,3.6
+Trichy,Bakery,436,2641,1231,27,0,3.1
+Salem,North Indian,397,1864,1100,27,0,3.4
+Hosur,Fast Food,961,270,123,19,0,3.2
+Salem,Cafe,829,2582,1611,25,1,3.5
+Tirunelveli,Bakery,510,2058,654,19,1,3.2
+Salem,Bakery,272,2394,858,16,0,3.4
+Trichy,Cafe,252,995,403,17,1,3.3
+Chennai,Chinese,430,386,127,27,1,3.3
+Madurai,Fast Food,255,250,246,19,1,4.0
+Erode,Chinese,202,1234,1078,13,0,3.8
+Coimbatore,South Indian,305,811,676,40,1,3.2
+Salem,North Indian,721,1904,1341,29,0,3.5
+Vellore,Fast Food,603,1417,1305,23,1,3.9
+Chennai,North Indian,931,1051,740,16,1,3.9
+Madurai,Biryani,327,2460,407,15,0,3.0
+Thanjavur,Fast Food,448,333,159,19,1,3.6
+Hosur,North Indian,853,1156,641,35,0,3.0
+Tirunelveli,Biryani,813,810,372,36,0,2.7
+Madurai,Cafe,759,2531,1282,24,0,3.2
+Trichy,Pizza,428,2249,2122,24,0,3.7
+Vellore,Bakery,768,1225,152,12,0,3.4
+Thanjavur,South Indian,933,2953,1203,28,0,3.2
+Madurai,Fast Food,681,2868,1911,39,1,3.1
+Thanjavur,Pizza,800,2214,473,25,1,3.1
+Erode,North Indian,314,1550,943,32,1,3.2
+Vellore,South Indian,615,560,261,18,1,3.3
+Vellore,South Indian,823,2422,1992,23,0,3.4
+Erode,Fast Food,790,2010,1656,11,0,3.7
+Madurai,Cafe,598,2185,597,10,0,3.4
+Trichy,South Indian,715,1871,290,17,0,3.0
+Coimbatore,Chinese,660,1395,1142,32,1,3.5
+Hosur,Fast Food,399,2070,1228,14,1,3.5
+Thanjavur,Chinese,221,1331,949,20,1,3.9
+Trichy,Cafe,751,2575,2105,37,0,3.2
+Hosur,Bakery,490,2460,2325,22,1,4.2
+Salem,Biryani,735,1768,578,37,1,2.7
+Hosur,Pizza,545,2918,2770,14,1,4.3
+Madurai,Bakery,252,2003,304,26,1,2.7
+Madurai,Pizza,820,832,176,25,1,3.0
+Vellore,North Indian,486,2962,2285,22,1,3.8
+Hosur,South Indian,782,480,220,30,1,3.6
+Coimbatore,Pizza,250,2795,511,24,0,3.0
+Chennai,South Indian,482,429,250,21,1,3.5
+Salem,Pizza,729,2992,837,15,0,2.9
+Vellore,Biryani,659,2588,686,17,1,3.4
+Hosur,Cafe,832,238,219,38,1,3.7
+Madurai,North Indian,602,1615,1303,19,1,3.9
+Hosur,Cafe,353,1775,1089,13,0,3.5
+Erode,Cafe,866,1409,144,36,1,2.6
+Thanjavur,South Indian,770,2234,1272,34,0,3.2
+Erode,Biryani,801,978,735,18,0,3.7
+Chennai,Cafe,957,2005,168,28,1,3.1
+Coimbatore,Cafe,484,1901,459,16,0,3.3
+Erode,Cafe,1000,873,363,39,1,3.3
+Trichy,Bakery,973,671,579,40,0,3.0
+Salem,Pizza,973,2482,1598,12,1,3.5
+Tirunelveli,North Indian,615,1709,1477,33,1,3.7
+Erode,North Indian,841,1157,1065,10,1,4.4
+Salem,North Indian,800,2101,1962,32,1,3.8
+Coimbatore,Chinese,196,352,177,25,0,3.0
+Tirunelveli,Chinese,547,2058,859,31,1,3.2
+Madurai,Pizza,820,605,526,25,1,4.0
+Trichy,South Indian,856,1717,544,24,1,3.5
+Erode,North Indian,852,1704,1215,38,1,3.1
+Trichy,Biryani,275,2062,287,31,0,2.8
+Thanjavur,South Indian,201,1566,598,14,0,3.0
+Tirunelveli,Biryani,750,1084,932,37,0,3.2
+Madurai,South Indian,433,792,233,27,1,3.3
+Coimbatore,South Indian,284,260,191,35,0,3.3
+Chennai,Chinese,421,414,164,33,1,3.2
+Coimbatore,Fast Food,609,1682,1151,28,0,3.3
+Salem,South Indian,894,2898,2235,19,1,3.9
+Chennai,South Indian,640,1845,973,31,0,3.1
+Hosur,North Indian,232,1519,1345,14,0,3.6
+Thanjavur,Bakery,540,2646,2273,19,1,3.9
+Vellore,North Indian,962,668,664,33,0,3.5
+Salem,Pizza,497,2057,916,23,0,3.1
+Erode,Cafe,533,825,803,39,1,3.3
+Coimbatore,North Indian,592,595,481,33,1,3.7
+Tirunelveli,South Indian,750,2500,2400,20,0,3.7
+Vellore,South Indian,444,2659,1379,21,0,3.3
+Salem,Chinese,822,2175,1018,37,0,2.8
+Tirunelveli,Bakery,267,1341,1275,17,1,4.2
+Thanjavur,South Indian,773,2894,1195,10,0,3.3
+Trichy,Bakery,509,225,123,37,0,3.0
+Vellore,North Indian,295,2793,225,12,0,3.0
+Hosur,Bakery,311,1715,738,33,1,3.3
+Thanjavur,North Indian,203,837,261,34,0,2.9
+Trichy,Fast Food,827,1936,1094,29,1,3.3
+Salem,North Indian,503,1960,327,19,1,3.2
+Trichy,South Indian,375,1818,1327,11,0,3.5
+Salem,Chinese,932,1246,692,20,0,3.1
+Vellore,Chinese,282,1757,1190,32,0,3.2
+Erode,North Indian,556,373,323,10,1,4.3
+Erode,Pizza,737,1856,1553,30,1,3.5
+Vellore,South Indian,482,903,732,24,1,3.5
+Coimbatore,Biryani,596,2612,1740,26,0,3.3
+Trichy,Bakery,376,1564,444,12,0,3.3
+Salem,Bakery,509,2843,704,17,0,2.9
+Salem,Chinese,766,826,771,12,0,4.2
+Hosur,Fast Food,922,2509,2473,24,1,4.1
+Erode,Chinese,600,479,340,24,1,3.8
+Thanjavur,South Indian,510,2278,403,19,1,3.2
+Chennai,Bakery,443,514,430,37,0,3.4
+Tirunelveli,Pizza,623,2577,2370,40,0,3.3
+Thanjavur,Biryani,479,2678,2048,26,0,3.7
+Hosur,North Indian,980,1606,1562,12,0,3.7
+Hosur,Fast Food,686,2341,750,21,1,3.6
+Vellore,Pizza,943,1585,1490,29,0,3.7
+Erode,North Indian,487,587,385,31,1,3.3
+Thanjavur,Chinese,491,533,398,31,0,3.6
+Trichy,Pizza,282,2637,447,19,1,3.3
+Erode,Chinese,836,2356,482,30,1,3.0
+Chennai,Bakery,466,938,319,20,1,3.2
+Madurai,Chinese,229,1411,307,26,0,3.0
+Thanjavur,Chinese,761,1743,415,15,0,3.3
+Thanjavur,Chinese,888,1992,189,23,1,3.1
+Salem,Fast Food,775,1367,1019,17,0,3.5
+Hosur,Biryani,526,2978,2436,24,1,3.9
+Vellore,Pizza,315,1017,920,29,0,3.7
+Chennai,Fast Food,530,2471,520,32,0,2.6
+Madurai,Cafe,610,2302,703,36,1,2.7
+Salem,Fast Food,507,309,206,11,1,3.8
+Salem,Pizza,233,1735,559,10,1,3.8
+Erode,Chinese,290,356,246,39,1,3.4
+Madurai,Fast Food,609,2720,121,38,0,2.5
+Salem,Chinese,711,2693,2261,23,0,3.7
+Salem,Cafe,274,395,222,23,1,3.2
+Hosur,South Indian,797,2310,1090,32,0,2.9
+Chennai,Bakery,396,2537,1806,15,0,3.6
+Erode,North Indian,688,2428,2178,35,0,3.3
+Hosur,South Indian,800,1784,864,18,0,3.2
+Coimbatore,Bakery,396,2891,2673,13,1,3.8
+Erode,Bakery,983,2832,817,36,1,3.3
+Hosur,Chinese,980,752,164,32,1,2.7
+Salem,South Indian,960,1017,1007,11,1,4.4
+Tirunelveli,Pizza,984,2424,2039,18,0,3.8
+Salem,Cafe,515,395,269,18,0,3.7
+Vellore,Pizza,911,2001,1932,40,1,3.5
+Madurai,Fast Food,858,2237,1604,39,1,3.5
+Vellore,North Indian,590,2667,839,27,1,3.1
+Coimbatore,Bakery,826,1410,727,24,1,3.2
+Hosur,Bakery,607,373,280,29,1,3.4
+Chennai,North Indian,837,2811,1763,21,0,3.7
+Madurai,Fast Food,185,717,168,17,1,3.2
+Thanjavur,South Indian,769,828,795,24,1,3.8
+Coimbatore,Chinese,692,1703,915,20,1,3.4
+Coimbatore,South Indian,903,962,611,26,1,3.8
+Coimbatore,Cafe,943,1266,1013,16,1,4.0
+Hosur,Biryani,275,755,175,24,0,3.2
+Hosur,North Indian,979,2993,1409,31,1,3.4
+Tirunelveli,Cafe,457,845,828,32,0,3.7
+Tirunelveli,Biryani,274,1023,911,14,0,4.0
+Chennai,Bakery,717,2544,1611,24,0,3.4
+Coimbatore,North Indian,466,1830,1568,33,1,3.6
+Vellore,North Indian,278,1498,1415,12,1,4.1
+Tirunelveli,Bakery,281,2458,845,34,0,2.8
+Chennai,North Indian,680,826,411,15,0,3.3
+Salem,Bakery,681,1363,261,18,0,3.1
+Tirunelveli,Cafe,278,2760,1340,29,0,3.1
+Madurai,Chinese,325,2898,2657,33,1,3.9
+Thanjavur,South Indian,995,316,120,11,1,3.7
+Thanjavur,Pizza,782,2817,224,25,1,3.1
+Trichy,Fast Food,400,1863,709,24,0,3.2
+Madurai,Fast Food,575,2183,2002,16,1,4.1
+Erode,Bakery,901,1614,916,14,1,3.7
+Coimbatore,Bakery,397,2110,350,18,1,3.1
+Coimbatore,South Indian,447,1773,1360,23,0,3.8
+Madurai,Bakery,741,1480,488,34,0,2.8
+Tirunelveli,Fast Food,660,1463,1118,10,0,4.0
+Tirunelveli,Fast Food,396,1081,697,21,0,3.2
+Hosur,Fast Food,442,2398,133,37,0,2.5
+Trichy,Bakery,932,1851,849,11,1,3.4
+Tirunelveli,Biryani,521,2466,1282,12,1,3.7
+Tirunelveli,Cafe,995,2752,2602,13,0,4.2
+Vellore,Bakery,963,1588,1242,40,1,3.5
+Salem,Pizza,662,364,123,11,0,3.4
+Hosur,Fast Food,302,2683,2211,14,1,4.2
+Erode,Chinese,552,2725,1325,28,1,3.3
+Tirunelveli,Fast Food,875,2505,1327,25,0,3.2
+Coimbatore,Pizza,747,1460,1388,10,1,4.0
+Thanjavur,Biryani,888,410,398,25,0,3.7
+Thanjavur,Pizza,301,2988,1092,11,0,3.2
+Hosur,Bakery,578,820,522,32,0,3.1
+Thanjavur,Fast Food,903,455,170,26,0,3.1
+Hosur,Pizza,471,909,570,39,1,3.3
+Trichy,Fast Food,346,1209,671,27,1,3.2
+Trichy,Cafe,871,1049,806,32,1,3.4
+Erode,Cafe,444,699,687,31,1,4.0
+Vellore,Bakery,941,799,397,11,1,4.0
+Coimbatore,Bakery,602,2886,1150,33,1,3.0
+Tirunelveli,Cafe,725,1312,381,13,0,3.1
+Tirunelveli,Biryani,803,1153,207,13,1,3.2
+Hosur,North Indian,847,763,105,40,0,2.5
+Hosur,Fast Food,816,1016,874,40,1,3.4
+Chennai,North Indian,817,2551,1051,27,0,3.3
+Madurai,Pizza,330,348,314,22,1,3.7
+Trichy,South Indian,159,1422,1263,29,0,3.8
+Erode,Cafe,615,2826,2325,26,1,3.9
+Madurai,Fast Food,429,989,928,13,1,3.9
+Hosur,Cafe,885,962,114,33,1,3.0
+Thanjavur,Biryani,329,2702,1760,36,1,3.3
+Coimbatore,Pizza,835,590,194,14,1,3.3
+Salem,South Indian,417,1771,582,24,1,3.5
+Trichy,South Indian,417,2877,1572,32,0,2.8
+Coimbatore,Fast Food,464,854,515,31,1,3.5
+Trichy,Bakery,779,1104,324,40,0,2.7
+Hosur,Bakery,575,2449,2028,34,0,3.5
+Thanjavur,North Indian,688,2029,1181,32,1,3.1
+Thanjavur,North Indian,213,2443,2170,16,0,3.6
+Tirunelveli,Fast Food,269,2986,941,32,1,2.8
+Tirunelveli,Fast Food,978,427,332,14,1,3.9
+Chennai,Fast Food,838,1462,144,22,1,3.2
+Salem,North Indian,196,1935,805,32,0,3.0
+Chennai,North Indian,633,329,173,23,0,3.4
+Vellore,Bakery,541,2037,1880,39,1,3.5
+Tirunelveli,Chinese,819,1624,342,15,1,3.3
+Salem,South Indian,924,293,176,24,1,3.5
+Salem,Biryani,621,1617,417,18,0,3.4
+Coimbatore,South Indian,978,2904,1817,29,0,3.1
+Coimbatore,North Indian,758,337,214,29,0,3.1
+Chennai,Pizza,599,1159,544,34,0,2.8
+Trichy,Biryani,985,2559,1406,28,1,3.2
+Madurai,Biryani,573,1430,663,11,0,3.5
+Vellore,Fast Food,198,1610,1417,31,1,3.8
+Erode,Pizza,568,811,407,22,0,3.4
+Hosur,Biryani,380,1431,395,35,1,3.2
+Tirunelveli,Pizza,576,2482,2270,14,1,3.9
+Salem,Bakery,812,523,330,37,1,3.0
+Salem,South Indian,424,1744,1479,29,0,3.7
+Salem,Biryani,640,1055,990,39,1,3.4
+Chennai,Biryani,344,680,590,39,0,3.4
+Salem,Pizza,395,2461,1417,34,1,3.2
+Tirunelveli,Bakery,465,1271,836,26,1,3.5
+Hosur,Bakery,358,1718,740,23,0,3.2
+Salem,Chinese,166,1268,1233,39,1,3.5
+Salem,Bakery,385,1755,1266,36,0,3.2
+Erode,Cafe,931,2201,2109,24,0,3.8
+Erode,Chinese,293,2438,2100,15,0,3.8
+Coimbatore,South Indian,932,226,152,14,0,3.3
+Madurai,South Indian,373,2271,1967,21,0,3.7
+Thanjavur,Fast Food,825,2198,164,10,1,3.0
+Tirunelveli,Cafe,698,1374,135,26,1,3.2
+Madurai,North Indian,248,2347,709,17,0,3.2
+Trichy,Bakery,423,1825,261,21,1,3.1
+Salem,Biryani,457,530,434,37,0,3.0
+Vellore,Pizza,715,2149,329,30,0,2.9
+Coimbatore,Fast Food,594,2841,1456,28,0,3.4
+Chennai,Biryani,366,2521,2047,18,0,3.9
+Trichy,South Indian,333,1488,132,40,0,2.5
+Vellore,North Indian,456,865,677,17,1,3.9
+Tirunelveli,Bakery,543,773,180,26,1,2.8
+Vellore,Biryani,227,1595,1339,34,1,3.8
+Erode,South Indian,799,1319,1022,25,0,3.4
+Vellore,Pizza,340,2984,2499,31,1,3.4
+Thanjavur,Cafe,967,1209,250,12,1,3.2
+Madurai,Pizza,474,1677,318,12,0,3.4
+Hosur,Bakery,929,1304,309,14,0,3.0
+Hosur,Pizza,255,307,122,21,0,3.2
+Erode,Pizza,162,1395,947,22,0,3.6
+Tirunelveli,Biryani,735,2334,794,31,1,2.9
+Trichy,Cafe,424,2219,697,12,0,3.2
+Vellore,Cafe,645,515,284,18,0,3.5
+Hosur,Biryani,618,638,238,19,0,3.5
+Erode,Pizza,973,1549,1001,20,1,3.8
+Thanjavur,Chinese,457,1513,1335,40,0,3.3
+Madurai,Pizza,476,1393,1105,40,0,3.1
+Trichy,Pizza,523,666,304,28,0,3.2
+Tirunelveli,South Indian,894,2090,2031,32,0,3.5
+Trichy,North Indian,988,1875,1478,25,0,3.6
+Salem,Cafe,824,831,533,35,1,3.1
+Thanjavur,Fast Food,746,1841,1194,26,1,3.6
+Erode,North Indian,261,1216,827,15,0,3.6
+Vellore,Bakery,965,1963,316,10,0,3.0
+Tirunelveli,Biryani,606,1732,901,24,0,3.1
+Chennai,Fast Food,257,1410,951,39,0,2.9
+Madurai,Bakery,469,1605,1032,35,0,3.2
+Erode,Fast Food,249,1994,1578,32,1,3.4
+Trichy,South Indian,979,671,123,37,1,2.9
+Madurai,Biryani,678,914,665,15,1,3.9
+Hosur,Biryani,966,1859,1389,15,0,3.7
+Vellore,Pizza,179,2715,908,24,1,3.2
+Salem,Biryani,435,456,395,13,0,3.7
+Salem,Fast Food,266,1274,1102,26,1,3.8
+Thanjavur,Pizza,751,667,456,21,1,3.7
+Trichy,North Indian,838,748,420,13,0,3.4
+Madurai,Bakery,860,779,623,22,1,3.8
+Thanjavur,Pizza,583,960,598,30,0,3.3
+Hosur,Cafe,293,966,422,36,1,3.2
+Erode,South Indian,646,759,299,36,1,3.4
+Tirunelveli,Fast Food,568,2214,1802,32,1,3.6
+Coimbatore,South Indian,964,1103,399,11,1,3.4
+Trichy,Chinese,949,2073,1258,33,1,3.4
+Coimbatore,North Indian,424,2424,1602,27,0,3.5
+Hosur,Biryani,585,619,353,19,0,3.4
+Erode,North Indian,599,680,342,16,1,3.8
+Thanjavur,Pizza,319,2723,670,35,0,2.9
+Chennai,Bakery,695,1351,1322,27,0,3.5
+Trichy,Cafe,736,1295,1153,38,0,3.1
+Vellore,South Indian,433,2886,619,32,0,2.6
+Erode,Biryani,929,2969,1708,25,0,3.3
+Trichy,Pizza,534,2051,254,30,0,2.7
+Trichy,Bakery,615,2199,1440,28,0,3.5
+Coimbatore,Fast Food,800,2920,1567,37,0,3.2
+Vellore,Biryani,589,1067,606,18,1,3.8
+Erode,Chinese,729,2187,1507,38,0,2.9
+Hosur,South Indian,277,847,551,24,0,3.7
+Vellore,Biryani,855,740,409,15,1,3.4
+Erode,Cafe,234,1723,1460,38,0,3.0
+Trichy,Biryani,589,2884,473,32,0,2.5
+Hosur,North Indian,285,2631,1026,26,1,3.0
+Erode,North Indian,582,741,589,12,0,3.7
+Coimbatore,North Indian,470,1705,712,14,1,3.7
+Madurai,Chinese,220,2372,134,29,0,2.6
+Salem,Chinese,571,2723,1912,37,0,2.9
+Coimbatore,Chinese,920,704,703,33,1,3.6
+Vellore,Bakery,960,772,353,18,0,3.1
+Thanjavur,Cafe,947,309,268,38,1,3.3
+Thanjavur,Biryani,915,1804,705,30,0,3.2
+Salem,Fast Food,545,661,346,25,0,3.2
+Chennai,Bakery,474,740,496,37,1,3.2
+Madurai,Fast Food,938,498,108,28,0,2.6
+Salem,South Indian,211,1830,1137,19,1,3.6
+Vellore,North Indian,805,2397,2302,29,0,3.4
+Trichy,North Indian,673,1032,927,14,1,4.0
+Coimbatore,Cafe,865,1991,1594,40,0,2.9
+Coimbatore,Pizza,268,2057,1353,29,0,3.2
+Madurai,North Indian,162,762,111,15,1,3.5
+Tirunelveli,Cafe,320,1723,359,33,1,3.1
+Coimbatore,South Indian,493,1958,657,26,0,2.9
+Thanjavur,North Indian,658,2064,1146,21,0,3.3
+Thanjavur,Chinese,526,844,361,34,0,3.2
+Coimbatore,Biryani,908,2284,110,11,0,2.9
+Hosur,Bakery,542,814,283,39,0,2.8
+Vellore,Biryani,479,1216,952,39,1,3.3
+Coimbatore,Bakery,272,2256,315,15,0,3.2
+Chennai,Pizza,220,2105,1873,19,1,3.8
+Tirunelveli,Fast Food,158,1711,510,19,1,3.5
+Salem,Fast Food,527,2623,2120,34,0,3.5
+Tirunelveli,Biryani,304,226,219,23,0,3.5
+Erode,South Indian,493,205,197,31,1,4.0
+Trichy,North Indian,360,2370,1075,23,1,3.7
+Madurai,Cafe,245,379,218,38,1,3.3
+Erode,Fast Food,915,547,397,13,0,3.7
+Vellore,North Indian,756,2525,355,23,0,2.7
+Trichy,Bakery,970,1809,1535,36,1,3.4
+Trichy,Biryani,226,1030,239,34,0,2.5
+Madurai,Fast Food,627,1486,932,13,1,4.0
+Salem,Fast Food,465,2097,642,37,0,2.5
+Trichy,South Indian,370,1542,403,12,0,3.5
+Vellore,South Indian,843,1424,632,36,0,2.6
+Vellore,Fast Food,719,2453,1123,13,1,3.4
+Madurai,North Indian,162,452,213,14,0,3.6
+Erode,North Indian,746,2600,1160,39,0,2.6
+Coimbatore,Biryani,811,2016,1757,14,0,4.0
+Erode,North Indian,193,2088,203,15,1,3.4
+Vellore,Fast Food,180,1767,1499,23,0,3.5
+Madurai,Cafe,436,2026,1909,14,0,3.9
+Thanjavur,Biryani,812,1408,1121,23,1,3.5
+Trichy,Pizza,290,1917,508,30,0,2.9
+Tirunelveli,South Indian,541,1670,1082,27,1,3.4
+Thanjavur,Bakery,547,1307,468,10,1,3.6
+Chennai,Cafe,209,2132,1184,21,0,3.6
+Coimbatore,Biryani,822,1187,645,27,0,3.4
+Salem,Pizza,513,911,280,17,1,3.6
+Erode,South Indian,870,1640,1262,28,0,3.4
+Salem,Fast Food,705,1465,459,25,0,2.8
+Salem,Biryani,170,2356,2057,10,1,4.3
+Salem,Chinese,498,926,921,37,1,3.4
+Madurai,Chinese,942,654,638,37,1,3.9
+Erode,Pizza,750,613,444,19,1,3.5
+Madurai,Pizza,960,2818,2095,30,1,3.3
+Tirunelveli,Bakery,378,2926,2512,36,0,3.3
+Trichy,Chinese,331,207,189,40,1,3.7
+Thanjavur,South Indian,336,2667,1403,39,0,3.0
+Coimbatore,Fast Food,294,1556,259,17,1,3.5
+Madurai,North Indian,991,2944,2717,33,1,3.6
+Trichy,Biryani,405,477,279,18,0,3.6
+Chennai,Pizza,598,1918,440,38,1,2.9
+Vellore,Bakery,709,1737,307,36,1,3.0
+Thanjavur,Biryani,316,2048,250,35,0,2.5
+Erode,Cafe,257,503,275,15,1,3.4
+Coimbatore,North Indian,496,2633,2613,38,1,3.8
+Vellore,Chinese,771,1978,421,11,0,3.1
+Salem,Pizza,863,2469,2312,18,1,3.9
+Coimbatore,South Indian,552,2541,2351,36,1,3.4
+Erode,South Indian,587,558,250,36,1,2.9
+Chennai,Biryani,324,2814,1295,12,1,3.8
+Trichy,Pizza,632,2203,1185,12,1,3.5
+Vellore,Bakery,341,2025,191,18,1,3.1
+Salem,Cafe,727,452,177,34,0,2.7
+Erode,Pizza,924,2615,1031,27,0,3.3
+Tirunelveli,Pizza,698,2144,1272,38,0,3.0
+Coimbatore,Pizza,881,342,228,28,0,3.1
+Hosur,Chinese,321,1067,927,16,0,3.5
+Coimbatore,Pizza,356,2769,705,36,1,2.8
+Coimbatore,North Indian,547,2478,1727,27,1,3.8
+Tirunelveli,Fast Food,162,2752,2506,26,1,3.6
+Madurai,Chinese,730,2608,2486,34,0,3.7
+Thanjavur,North Indian,954,1371,1196,38,1,3.7
+Trichy,Pizza,820,2188,2037,11,0,3.8
+Madurai,Pizza,189,1821,778,32,0,2.7
+Hosur,Cafe,531,282,186,36,1,3.2
+Hosur,North Indian,383,750,407,33,1,3.4
+Erode,Cafe,896,1907,1338,30,0,3.1
+Salem,Pizza,908,2184,1631,36,0,3.2
+Madurai,North Indian,468,2275,1752,14,0,3.5
+Salem,South Indian,405,335,216,11,1,3.9
+Trichy,Bakery,993,2101,1134,22,0,3.4
+Salem,Bakery,650,2633,1927,15,1,3.9
+Erode,Bakery,317,1259,285,19,0,3.0
+Madurai,Biryani,376,2851,1022,31,0,2.8
+Vellore,South Indian,949,2994,136,25,0,2.8
+Thanjavur,South Indian,379,1233,725,32,1,3.3
+Vellore,Bakery,620,1232,546,24,1,3.5
+Thanjavur,Pizza,748,619,107,26,1,3.1
+Thanjavur,Cafe,455,642,593,12,1,4.4
+Erode,Cafe,417,2887,2768,19,0,3.6
+Salem,South Indian,974,2657,1755,31,1,3.5
+Chennai,Fast Food,452,1262,957,22,1,3.9
+Thanjavur,Biryani,501,1110,802,27,1,3.8
+Erode,Cafe,324,2893,2386,15,1,3.7
+Madurai,Cafe,892,2489,849,40,1,3.0
+Salem,Bakery,378,1457,961,35,1,3.3
+Thanjavur,Cafe,624,682,581,11,0,3.8
+Salem,North Indian,847,1763,1185,19,1,3.4
+Madurai,Chinese,355,1603,938,28,1,3.2
+Madurai,North Indian,649,1562,1392,15,1,4.1
+Chennai,Fast Food,430,1057,879,34,0,3.4
+Madurai,Fast Food,954,560,166,29,1,3.2
+Vellore,Pizza,638,1770,109,11,0,3.2
+Chennai,Bakery,925,2375,880,10,0,3.4
+Salem,Biryani,860,1610,739,14,0,3.3
+Thanjavur,Cafe,321,467,123,19,1,3.3
+Tirunelveli,Bakery,594,748,450,38,1,3.2
+Salem,Chinese,981,1852,139,17,0,3.1
+Madurai,Biryani,901,289,250,26,0,3.3
+Chennai,Pizza,805,1247,1195,29,0,3.6
+Chennai,North Indian,819,280,112,32,0,2.9
+Vellore,North Indian,710,1235,1071,32,0,3.3
+Chennai,Cafe,580,2910,513,31,1,3.0
+Madurai,Pizza,1000,629,623,33,0,3.4
+Coimbatore,Fast Food,353,2694,918,34,1,3.3
+Salem,Bakery,870,1878,704,15,0,3.3
+Salem,Fast Food,488,1160,105,10,0,3.3
+Thanjavur,Fast Food,302,568,499,26,0,3.7
+Coimbatore,Cafe,809,1146,1035,19,1,3.9
+Coimbatore,Chinese,190,1390,837,35,1,3.3
+Coimbatore,North Indian,926,387,104,37,0,2.8
+Madurai,Bakery,516,1992,1373,18,0,3.5
+Erode,Chinese,266,1841,919,40,1,3.0
+Vellore,Fast Food,969,1927,1428,38,0,2.9
+Chennai,Chinese,256,1904,1309,25,1,3.4
+Vellore,Bakery,776,318,275,38,0,3.3
+Hosur,North Indian,571,2005,194,12,1,3.3
+Chennai,Biryani,835,1585,1163,26,0,3.4
+Salem,Fast Food,504,2918,2870,30,1,3.6
+Tirunelveli,South Indian,161,2835,742,26,1,3.4
+Madurai,North Indian,919,2213,1413,17,1,4.0
+Chennai,Biryani,713,2835,1650,22,0,3.1
+Hosur,Fast Food,240,2241,1931,20,0,4.0
+Chennai,North Indian,563,1888,173,27,0,2.9
+Thanjavur,Cafe,670,2503,947,30,1,3.4
+Erode,South Indian,986,1113,964,24,1,3.8
+Thanjavur,Fast Food,883,2891,1588,32,1,3.1
+Salem,South Indian,499,1654,1397,40,1,3.5
+Erode,North Indian,196,872,604,14,1,3.6
+Thanjavur,Biryani,342,694,502,16,1,4.0
+Salem,Bakery,260,1897,195,39,0,2.7
+Hosur,Fast Food,824,2613,2165,14,1,3.7
+Chennai,Pizza,749,2178,825,32,0,3.1
+Madurai,North Indian,546,2893,2559,29,1,3.7
+Vellore,Pizza,773,1216,660,22,1,3.8
+Hosur,Chinese,291,1890,1333,32,1,3.7
+Tirunelveli,Bakery,878,2467,990,16,0,3.4
+Trichy,Bakery,838,743,282,26,1,3.4
+Erode,Fast Food,746,2537,1809,31,1,3.7
+Vellore,South Indian,685,636,125,22,0,2.7
+Chennai,Biryani,423,859,393,31,1,3.0
+Chennai,Cafe,358,2416,232,21,1,2.8
+Tirunelveli,Biryani,910,2850,2398,22,0,3.6
+Trichy,South Indian,540,1787,953,40,1,3.4
+Chennai,South Indian,911,1229,515,29,1,3.4
+Erode,Biryani,944,992,401,24,0,3.4
+Coimbatore,Chinese,327,2304,588,22,0,3.0
+Tirunelveli,Cafe,283,859,698,37,1,3.2
+Hosur,Chinese,190,829,430,29,0,3.3
+Thanjavur,Cafe,652,2545,2353,21,0,3.9
+Erode,Biryani,338,2332,379,35,0,2.6
+Tirunelveli,Pizza,244,1631,553,38,0,2.9
+Erode,Bakery,450,1094,1073,34,1,4.0
+Chennai,North Indian,834,1617,1012,17,0,3.8
+Erode,Pizza,965,664,495,18,1,3.5
+Tirunelveli,Bakery,676,2283,1925,25,0,3.4
+Salem,Bakery,676,537,149,15,0,3.3
+Salem,Biryani,851,1937,1811,13,0,3.9
+Vellore,North Indian,914,829,124,24,1,2.8
+Coimbatore,South Indian,332,1231,244,28,0,3.1
+Vellore,Pizza,611,2781,1756,23,1,3.3
+Coimbatore,South Indian,806,2732,359,34,0,2.8
+Coimbatore,Bakery,664,634,396,35,1,3.4
+Trichy,Fast Food,540,1818,1783,31,0,3.5
+Tirunelveli,Biryani,289,1801,1731,35,1,3.9
+Madurai,Cafe,843,2853,1628,40,0,3.0
+Tirunelveli,Chinese,276,371,102,28,1,3.1
+Coimbatore,Cafe,365,1608,533,23,0,2.9
+Salem,Cafe,348,669,285,31,0,3.2
+Tirunelveli,Fast Food,810,2451,399,19,0,2.8
+Salem,Fast Food,488,1662,362,31,0,2.6
+Thanjavur,North Indian,348,1501,1095,24,1,3.7
+Trichy,Chinese,729,2521,1592,35,1,3.6
+Madurai,South Indian,470,1208,553,32,1,3.1
+Erode,Chinese,845,1558,1082,24,1,3.5
+Trichy,Fast Food,714,645,279,30,0,3.2
+Madurai,Biryani,419,2766,413,33,0,2.9
+Tirunelveli,South Indian,982,2583,2471,22,0,4.0
+Tirunelveli,Cafe,706,2410,2033,30,0,3.4
+Salem,Cafe,287,2103,1126,26,0,3.2
+Tirunelveli,South Indian,828,1178,439,34,0,2.9
+Madurai,Chinese,903,2180,1569,11,0,3.9
+Salem,North Indian,420,1713,579,11,0,3.3
+Erode,Pizza,630,2062,1905,11,0,4.2
+Erode,North Indian,870,2335,1220,36,1,3.2
+Thanjavur,Chinese,535,2877,1650,21,0,3.4
+Vellore,Biryani,678,1862,822,36,1,3.1
+Hosur,South Indian,663,769,550,15,0,3.4
+Trichy,Biryani,303,965,261,21,0,3.1
+Vellore,Bakery,887,664,593,31,1,3.7
+Thanjavur,Chinese,812,1883,145,17,0,2.7
+Thanjavur,Chinese,287,2778,2199,11,0,3.5
+Trichy,Chinese,679,1860,1327,28,0,3.6
+Trichy,North Indian,371,2039,1342,25,1,3.4
+Vellore,Chinese,963,2586,844,29,1,2.9
+Erode,Fast Food,760,2619,381,17,1,3.1
+Coimbatore,South Indian,357,2341,2165,31,1,3.9
+Thanjavur,North Indian,331,2149,259,38,0,2.5
+Madurai,South Indian,943,2979,2759,23,1,3.8
+Chennai,Pizza,384,2174,1661,21,0,3.5
+Trichy,Fast Food,934,1152,271,19,1,3.1
+Chennai,South Indian,741,2340,582,26,0,2.9
+Salem,Bakery,568,1683,318,14,1,3.4
+Trichy,Cafe,698,1934,1256,21,1,3.9
+Vellore,Biryani,573,2461,2383,25,0,3.6
+Tirunelveli,Fast Food,409,1456,1283,21,1,4.0
+Coimbatore,Biryani,607,862,202,16,1,3.5
+Tirunelveli,South Indian,314,1793,1402,10,0,4.0
+Hosur,Pizza,240,462,234,17,1,3.3
+Chennai,Pizza,560,2714,2234,19,0,3.9
+Madurai,Fast Food,599,243,151,37,1,3.1
+Thanjavur,Biryani,779,894,790,11,1,3.9
+Chennai,Chinese,238,1330,918,21,1,3.6
+Salem,South Indian,904,481,146,27,1,3.3
+Tirunelveli,Bakery,505,1332,563,29,0,3.0
+Vellore,South Indian,417,916,516,26,0,3.3
+Tirunelveli,Cafe,498,679,625,40,1,3.7
+Thanjavur,Cafe,860,2013,872,28,1,3.4
+Erode,Fast Food,847,2087,1936,28,0,3.6
+Trichy,North Indian,541,2795,1002,31,0,3.1
+Vellore,Bakery,678,2394,139,32,1,2.7
+Coimbatore,Pizza,839,1600,255,27,0,2.8
+Erode,Biryani,737,1302,474,40,0,2.8
+Salem,Biryani,903,1191,643,16,0,3.2
+Salem,Bakery,309,636,222,39,0,2.9
+Hosur,South Indian,932,2417,273,37,1,2.7
+Erode,Fast Food,738,1325,1105,15,1,3.9
+Thanjavur,Chinese,205,2353,1833,25,0,3.5
+Vellore,Chinese,618,693,630,24,1,3.9
+Chennai,Biryani,538,2579,512,20,1,3.3
+Trichy,Chinese,711,1276,585,18,1,3.8
+Erode,Bakery,338,2242,1836,16,1,4.0
+Erode,Bakery,560,1345,1023,15,0,3.9
+Salem,North Indian,888,1305,582,27,1,3.5
+Salem,Chinese,969,812,584,35,0,3.0
+Hosur,Chinese,795,2317,2287,33,1,3.9
+Trichy,Cafe,725,2525,295,22,0,3.0
+Chennai,Biryani,983,1241,1075,36,0,3.3
+Erode,Cafe,519,1675,1247,27,1,3.5
+Vellore,North Indian,509,2983,2580,16,0,4.0
+Trichy,Bakery,482,2957,2190,25,1,3.9
+Vellore,Cafe,624,2787,693,37,0,2.8
+Erode,Pizza,796,2708,2441,22,0,3.4
+Erode,Biryani,471,1497,1437,19,1,4.0
+Vellore,Cafe,605,1687,1631,28,1,3.8
+Madurai,South Indian,278,1161,615,40,0,2.8
+Vellore,North Indian,247,461,342,27,0,3.1
+Vellore,North Indian,256,1275,418,12,1,3.4
+Salem,Cafe,603,2766,617,14,0,2.9
+Erode,Bakery,637,2113,2096,37,1,3.7
+Madurai,Chinese,755,2647,1970,30,1,3.6
+Tirunelveli,Cafe,505,2172,1030,35,0,2.9
+Erode,Pizza,416,837,410,10,0,3.5
+Madurai,Bakery,443,2121,1195,10,1,4.0
+Hosur,Cafe,159,1963,1734,19,0,3.9
+Tirunelveli,Bakery,343,1886,1248,23,1,3.5
+Vellore,Pizza,375,1277,262,23,0,3.0
+Thanjavur,Cafe,441,2856,2278,35,1,3.4
+Coimbatore,Chinese,289,1386,326,30,1,3.1
+Trichy,Fast Food,342,1513,139,14,0,3.3
+Chennai,Chinese,254,1355,651,14,1,3.7
+Salem,North Indian,304,260,226,16,1,3.9
+Hosur,Bakery,624,329,184,12,0,3.3
+Vellore,North Indian,706,2125,471,16,1,3.5
+Chennai,North Indian,936,1219,888,34,1,3.3
+Chennai,Biryani,621,584,366,31,0,3.2
+Trichy,Bakery,312,2777,272,33,0,2.5
+Trichy,Biryani,519,413,211,13,0,3.5
+Erode,South Indian,321,1330,1297,13,1,4.3
+Chennai,South Indian,745,2146,1509,29,0,3.2
+Coimbatore,Biryani,311,2247,474,31,1,3.2
+Chennai,South Indian,514,2840,730,32,0,2.6
+Salem,Bakery,721,2840,1522,35,1,3.4
+Chennai,Pizza,516,751,356,38,0,2.9
+Hosur,Cafe,705,2207,877,28,0,3.1
+Erode,Fast Food,431,2652,2371,15,0,3.8
+Hosur,Cafe,989,1278,1209,21,1,3.6
+Tirunelveli,Pizza,901,959,119,29,1,3.1
+Salem,Bakery,888,459,437,40,1,3.4
+Hosur,Chinese,777,1359,760,23,1,3.3
+Tirunelveli,North Indian,194,731,282,37,0,2.7
+Hosur,Biryani,251,330,246,30,1,3.6
+Tirunelveli,Cafe,200,1700,552,29,0,2.7
+Salem,Fast Food,231,2117,1740,30,0,3.3
+Vellore,Bakery,963,438,415,18,0,3.9
+Trichy,North Indian,371,2327,497,13,0,3.2
+Salem,Biryani,688,2890,1118,28,0,3.1
+Tirunelveli,Pizza,914,632,466,31,1,3.6
+Vellore,North Indian,320,938,663,22,1,3.8
+Tirunelveli,Fast Food,510,1490,1226,20,1,3.8
+Vellore,Bakery,773,1185,538,22,1,3.3
+Hosur,Fast Food,556,200,192,11,1,4.2
+Tirunelveli,Chinese,459,226,138,17,0,3.7
+Chennai,Cafe,716,2294,733,13,0,3.2
+Madurai,Chinese,421,1703,1292,17,0,3.5
+Trichy,North Indian,734,1837,1265,39,0,3.2
+Erode,Fast Food,327,2199,490,29,1,2.8
+Thanjavur,Pizza,230,429,271,21,1,3.6
+Coimbatore,Biryani,915,2873,2567,39,0,3.4
+Vellore,South Indian,462,2347,268,20,0,2.8
+Salem,Chinese,201,2959,1709,24,0,3.1
+Trichy,Pizza,301,741,444,12,1,3.8
+Chennai,Pizza,418,548,304,26,1,3.6
+Madurai,Chinese,642,2490,911,25,1,3.4
+Salem,Biryani,398,493,236,34,1,3.1
+Thanjavur,North Indian,265,2951,1794,23,1,3.5
+Erode,Bakery,758,2884,199,34,1,2.6
+Erode,Fast Food,788,797,551,11,0,3.5
+Erode,Chinese,925,551,157,33,0,2.7
+Thanjavur,Chinese,989,1378,128,20,0,2.8
+Hosur,South Indian,489,1056,857,27,0,3.3
+Tirunelveli,Cafe,711,2178,678,32,0,2.8
+Tirunelveli,South Indian,411,897,161,19,0,3.2
+Thanjavur,Cafe,204,2104,1440,40,0,2.8
+Trichy,Bakery,260,278,174,37,1,3.1
+Vellore,North Indian,473,2185,460,15,0,3.1
+Hosur,South Indian,190,1213,1184,19,1,4.0
+Madurai,South Indian,505,1641,827,30,1,3.1
+Tirunelveli,Cafe,981,453,420,18,1,4.2
+Chennai,Cafe,380,821,449,38,1,3.3
+Coimbatore,Pizza,683,2977,2608,37,0,3.3
+Thanjavur,Chinese,586,1479,1339,20,1,3.9
+Salem,Chinese,744,2417,928,37,0,2.7
+Tirunelveli,Chinese,590,794,771,39,0,3.3
+Tirunelveli,North Indian,338,1500,398,33,0,3.0
+Vellore,Pizza,460,2014,1627,39,1,3.2
+Salem,North Indian,284,956,126,34,1,2.9
+Thanjavur,Biryani,760,1151,572,31,0,3.0
+Hosur,Chinese,664,2676,2020,32,1,3.3
+Vellore,Fast Food,635,763,267,16,0,2.9
+Chennai,Cafe,572,1111,860,31,0,3.5
+Coimbatore,Chinese,599,2727,2106,32,1,3.8
+Salem,Pizza,564,371,294,33,1,3.5
+Thanjavur,South Indian,683,647,562,24,0,3.8
+Salem,Pizza,902,360,298,26,0,3.3
+Hosur,Pizza,461,1371,1044,15,1,3.7
+Chennai,Chinese,624,2846,1950,12,0,3.5
+Thanjavur,Chinese,552,1893,762,24,0,2.9
+Thanjavur,Biryani,615,569,228,20,0,3.3
+Coimbatore,North Indian,266,2040,1398,21,0,3.5
+Vellore,Chinese,537,2454,1658,11,0,3.9
+Thanjavur,Chinese,316,792,283,34,0,2.8
+Trichy,Fast Food,445,2765,840,13,0,3.5
+Chennai,Cafe,162,2078,1119,37,1,3.2
+Chennai,Fast Food,393,1088,702,31,1,3.4
+Hosur,North Indian,765,2658,126,17,1,3.2
+Tirunelveli,Biryani,200,957,251,11,1,3.2
+Chennai,Cafe,489,559,125,13,1,3.7
+Madurai,Cafe,775,2907,2536,28,0,3.8
+Thanjavur,Bakery,186,581,493,19,1,3.8
+Vellore,North Indian,926,1950,1827,27,0,3.5
+Madurai,North Indian,861,1324,774,26,1,3.5
+Salem,South Indian,261,2540,2266,12,1,4.2
+Thanjavur,Cafe,587,2693,1396,18,1,3.8
+Thanjavur,Fast Food,682,2788,2138,25,0,3.7
+Salem,Cafe,348,206,115,10,1,3.8
+Coimbatore,Biryani,968,2720,1798,23,0,3.3
+Tirunelveli,Biryani,161,2823,924,32,1,2.9
+Coimbatore,Cafe,457,2275,1426,34,0,2.9
+Erode,Bakery,555,2530,219,36,0,2.5
+Erode,Fast Food,635,345,265,14,1,3.7
+Hosur,Bakery,623,1895,1620,11,1,4.1
+Erode,South Indian,363,2565,1458,35,1,3.0
+Madurai,Cafe,181,1589,868,30,0,3.2
+Vellore,Chinese,759,678,415,32,1,3.5
+Trichy,Pizza,238,2235,1073,21,1,3.7
+Trichy,Biryani,687,1438,458,13,1,3.6
+Salem,North Indian,604,2272,202,35,1,3.0
+Madurai,Biryani,498,2180,1371,34,1,3.1
+Coimbatore,Chinese,360,349,217,22,0,3.1
+Chennai,North Indian,491,2112,1921,11,0,3.9
+Trichy,South Indian,741,1478,1408,38,0,3.3
+Salem,Cafe,433,2380,1407,34,1,3.4
+Trichy,Chinese,311,1320,334,10,0,3.1
+Erode,Bakery,427,779,390,28,0,2.9
+Trichy,Bakery,703,2017,203,14,0,3.0
+Chennai,North Indian,542,420,144,23,1,3.1
+Thanjavur,Fast Food,781,1656,739,20,0,3.4
+Tirunelveli,North Indian,923,2107,1262,14,0,3.7
+Hosur,North Indian,616,1471,1419,32,1,3.7
+Salem,Chinese,781,1256,844,22,0,3.6
+Erode,Bakery,614,2196,223,12,1,3.0
+Hosur,Fast Food,324,1356,813,29,0,3.2
+Vellore,North Indian,483,2477,390,35,1,2.9
+Vellore,Pizza,394,2743,1098,27,0,3.3
+Vellore,North Indian,498,1052,933,32,1,3.8
+Vellore,Bakery,707,1167,454,31,0,3.1
+Thanjavur,Fast Food,267,2625,2541,24,1,3.9
+Hosur,Chinese,465,1862,242,29,0,2.9
+Thanjavur,Pizza,485,2224,351,12,0,3.3
+Thanjavur,South Indian,925,800,776,14,1,4.1
+Vellore,Fast Food,350,1042,797,38,1,3.3
+Trichy,Pizza,885,1610,282,28,0,2.9
+Tirunelveli,Pizza,280,1404,227,21,0,2.6
+Tirunelveli,Bakery,262,1355,163,17,1,3.3
+Vellore,Bakery,878,1767,931,22,1,3.5
+Madurai,Fast Food,292,970,668,22,1,3.9
+Madurai,Cafe,836,714,237,10,0,3.4
+Madurai,Fast Food,823,1988,378,12,0,3.2
+Vellore,Fast Food,957,2675,1843,29,0,3.3
+Vellore,Fast Food,543,1655,562,15,1,3.5
+Thanjavur,Fast Food,898,1169,1127,18,1,4.3
+Thanjavur,Bakery,184,355,347,32,1,3.5
+Hosur,North Indian,295,2356,1244,24,0,3.3
+Thanjavur,North Indian,401,2135,1391,33,0,3.3
+Tirunelveli,Cafe,777,416,275,27,0,3.3
+Tirunelveli,Fast Food,737,1557,962,21,1,3.5
+Chennai,Cafe,894,2508,1166,11,1,3.7
+Thanjavur,South Indian,822,1395,1378,10,1,4.2
+Madurai,North Indian,952,1338,616,14,1,3.4
+Trichy,South Indian,909,656,278,39,0,2.9
+Erode,Chinese,417,1167,1093,15,0,3.7
+Coimbatore,Chinese,759,831,607,34,1,3.6
+Salem,Fast Food,893,2811,785,16,1,3.1
+Trichy,North Indian,203,886,575,22,1,3.5
+Tirunelveli,Biryani,538,2999,2990,22,1,3.8
+Tirunelveli,Pizza,162,1382,1019,22,1,4.0
+Chennai,North Indian,694,2810,1549,40,1,3.2
+Trichy,Bakery,426,1293,301,18,1,3.2
+Salem,Biryani,682,1582,1487,32,0,3.4
+Chennai,South Indian,219,248,205,13,0,3.9
+Erode,Biryani,892,1360,615,16,0,3.0
+Coimbatore,South Indian,758,2889,988,40,0,2.9
+Coimbatore,North Indian,769,732,484,31,0,3.5
+Madurai,Cafe,451,2112,1452,39,0,3.2
+Trichy,Pizza,858,2934,1424,18,0,3.5
+Trichy,South Indian,541,1791,781,11,1,3.9
+Trichy,Chinese,601,484,351,39,0,3.2
+Madurai,Fast Food,261,789,653,34,1,3.4
+Coimbatore,Fast Food,882,1260,311,11,0,3.0
+Trichy,Fast Food,169,2238,709,30,0,3.2
+Vellore,Cafe,305,1550,901,28,0,3.2
+Hosur,Fast Food,596,1854,1828,33,0,3.6
+Chennai,Pizza,855,2174,596,28,1,3.0
+Trichy,Pizza,206,2789,2750,12,1,4.2
+Erode,North Indian,620,1387,515,15,0,3.6
+Salem,Cafe,862,1797,318,30,1,3.0
+Hosur,Biryani,293,346,149,10,0,3.4
+Coimbatore,Cafe,661,2387,1940,40,0,2.9
+Chennai,Bakery,956,375,307,13,0,3.9
+Tirunelveli,Fast Food,844,2397,710,33,0,3.1
+Chennai,Chinese,650,2878,178,25,0,2.6
+Madurai,South Indian,326,2791,304,38,1,2.9
+Coimbatore,Fast Food,775,899,705,12,0,3.5
+Thanjavur,Biryani,214,1030,536,20,1,3.4
+Thanjavur,Chinese,479,1073,882,11,0,3.7
+Coimbatore,Cafe,294,1900,444,32,1,3.0
+Hosur,Biryani,745,366,168,13,1,3.8
+Chennai,Fast Food,232,226,100,15,0,3.5
+Thanjavur,Cafe,576,2149,619,16,0,3.3
+Tirunelveli,Fast Food,571,1179,457,29,0,3.1
+Hosur,North Indian,792,1433,812,23,0,3.3
+Salem,North Indian,692,591,416,21,0,3.5
+Salem,Cafe,204,993,215,35,0,2.8
+Hosur,Fast Food,330,854,786,39,0,3.1
+Erode,Cafe,364,1980,614,20,1,3.0
+Chennai,Chinese,311,319,224,26,0,3.1
+Salem,Fast Food,756,2574,1435,23,0,3.4
+Erode,Biryani,947,651,433,17,0,3.4
+Vellore,Biryani,534,1103,175,25,1,2.8
+Vellore,Chinese,371,2696,1963,15,1,3.8
+Hosur,Biryani,797,1668,652,16,1,3.2
+Thanjavur,South Indian,437,759,213,37,1,2.9
+Madurai,Bakery,375,1408,1336,15,0,3.9
+Tirunelveli,Biryani,238,1886,1855,26,1,4.1
+Salem,Fast Food,623,1343,129,33,1,3.0
+Salem,Biryani,485,1978,1286,17,0,3.8
+Chennai,Pizza,195,364,340,33,0,3.4
+Vellore,Fast Food,979,601,331,25,0,3.0
+Chennai,Pizza,373,743,467,19,0,3.5
+Coimbatore,South Indian,641,2940,1348,15,1,3.8
+Thanjavur,South Indian,615,2099,1680,14,1,3.7
+Erode,Fast Food,870,2794,105,37,0,2.5
+Erode,South Indian,453,1944,1641,18,0,3.9
+Coimbatore,Bakery,903,424,363,40,1,3.7
+Coimbatore,Pizza,524,2106,1367,11,1,3.7
+Tirunelveli,North Indian,724,1038,241,20,0,3.1
+Hosur,Biryani,921,1123,756,21,1,3.7
+Vellore,Cafe,205,459,290,21,1,3.6
+Tirunelveli,North Indian,631,2378,2282,38,1,3.6
+Erode,North Indian,342,2075,278,12,1,3.5
+Trichy,North Indian,261,874,382,13,0,3.4
+Salem,South Indian,450,1906,1497,27,0,3.4
+Vellore,Fast Food,905,2840,187,19,0,2.6
+Salem,Bakery,571,2570,1504,30,1,3.4
+Tirunelveli,Fast Food,618,1445,1261,14,1,3.8
+Trichy,Biryani,645,1723,690,34,0,2.7
+Trichy,Fast Food,320,2733,758,32,1,2.8
+Madurai,Chinese,315,1174,339,11,1,3.5
+Hosur,Cafe,528,955,310,27,0,3.1
+Erode,Chinese,531,2036,1205,15,1,3.5
+Chennai,Pizza,661,795,569,39,1,3.1
+Tirunelveli,Bakery,812,1410,1070,38,1,3.7
+Thanjavur,Chinese,968,2515,1910,20,0,3.7
+Chennai,Chinese,844,2456,578,19,0,3.0
+Salem,Fast Food,515,578,267,11,0,3.5
+Salem,Cafe,350,292,121,27,1,3.4
+Coimbatore,Pizza,349,2208,1401,29,0,3.5
+Erode,Pizza,301,1951,857,22,1,3.1
+Erode,Bakery,465,2025,1890,27,0,3.4
+Hosur,Pizza,972,2012,691,15,1,3.6
+Vellore,Chinese,751,2649,452,14,0,3.0
+Tirunelveli,Bakery,217,2619,1639,12,0,3.5
+Trichy,Pizza,329,2476,1992,32,0,3.2
+Vellore,Cafe,717,2209,272,36,1,3.0
+Trichy,Fast Food,722,2098,559,10,0,3.1
+Trichy,Fast Food,277,2878,2827,38,1,3.6
+Hosur,Biryani,179,688,383,25,0,3.3
+Erode,Fast Food,729,1986,1878,18,1,4.3
+Coimbatore,Bakery,674,2556,171,37,1,2.5
+Chennai,Chinese,477,2088,1898,32,0,3.4
+Chennai,Cafe,519,1918,1403,39,1,3.1
+Trichy,North Indian,676,993,884,30,0,3.6
+Thanjavur,Chinese,706,1521,747,36,1,3.0
+Erode,North Indian,697,2575,1540,36,0,2.8
+Tirunelveli,Cafe,531,2186,1787,20,0,3.4
+Madurai,Biryani,342,2488,2253,37,0,3.3
+Coimbatore,North Indian,988,737,117,25,1,2.9
+Erode,Chinese,986,2010,1922,29,1,3.6
+Trichy,South Indian,912,685,327,14,0,3.5
+Trichy,Chinese,364,733,180,23,0,2.7
+Hosur,Pizza,193,1004,210,11,0,3.2
+Trichy,South Indian,217,1435,121,34,0,2.8
+Thanjavur,Biryani,751,1019,289,31,1,2.8
+Madurai,Cafe,743,1624,821,15,0,3.4
+Coimbatore,North Indian,989,2568,157,26,0,2.9
+Trichy,Chinese,922,2400,117,33,0,2.8
+Tirunelveli,Fast Food,525,2614,858,24,0,2.9
+Erode,Pizza,584,1077,626,17,1,3.4
+Erode,North Indian,627,651,632,14,1,4.2
+Trichy,South Indian,234,1543,1111,13,1,3.7
+Thanjavur,Cafe,853,2018,562,27,1,3.0
+Vellore,Biryani,221,2148,1605,15,0,3.9
+Hosur,North Indian,555,1994,1170,31,0,2.9
+Vellore,Pizza,861,2618,516,33,0,2.5
+Salem,Bakery,355,2636,1755,13,0,3.8
+Hosur,Cafe,933,2583,2531,18,1,3.9
+Thanjavur,Pizza,646,2294,1242,14,1,3.4
+Trichy,Fast Food,659,1145,375,10,0,3.5
+Coimbatore,Fast Food,844,309,145,22,1,3.2
+Thanjavur,North Indian,928,513,438,34,1,3.7
+Salem,Cafe,827,2239,2108,26,1,3.8
+Tirunelveli,South Indian,932,329,210,38,0,3.0
+Erode,Pizza,603,2082,173,11,0,3.1
+Trichy,Chinese,653,1964,375,19,1,3.2
+Coimbatore,Fast Food,825,2468,2309,28,1,3.8
+Madurai,South Indian,550,1278,1113,28,1,3.8
+Erode,Cafe,478,451,114,28,0,2.7
+Erode,Bakery,978,2591,210,34,1,2.7
+Vellore,Bakery,515,1887,819,11,0,3.3
+Trichy,North Indian,854,468,256,13,1,3.5
+Tirunelveli,Bakery,188,2087,1447,37,1,3.4
+Vellore,Cafe,170,2123,1304,10,1,3.7
+Vellore,Bakery,736,600,513,25,0,3.7
+Salem,Bakery,658,2259,1490,15,1,3.7
+Vellore,Biryani,658,2802,408,36,0,2.5
+Chennai,Cafe,737,1846,1747,17,0,3.9
+Thanjavur,North Indian,756,1579,659,12,1,3.5
+Erode,North Indian,817,1436,1133,35,1,3.4
+Tirunelveli,Bakery,354,1897,923,18,1,3.6
+Tirunelveli,Chinese,169,2771,2214,37,0,3.3
+Salem,Fast Food,424,2812,2282,35,1,3.8
+Chennai,Biryani,523,2094,402,17,0,3.2
+Trichy,Pizza,570,1505,231,30,0,3.0
+Trichy,Cafe,811,857,362,31,0,2.9
+Coimbatore,Chinese,346,313,162,35,1,3.2
+Tirunelveli,Pizza,582,2849,251,16,0,2.8
+Chennai,Cafe,958,1337,1227,15,0,4.1
+Hosur,South Indian,206,543,260,29,1,3.5
+Vellore,Bakery,837,2892,469,22,0,2.8
